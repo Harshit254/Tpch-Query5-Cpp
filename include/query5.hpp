@@ -5,6 +5,8 @@
 #include <vector>
 #include <map>
 
+extern std::string g_table_path;
+
 // Function to parse command line arguments
 bool parseArgs(int argc, char* argv[], std::string& r_name, std::string& start_date, std::string& end_date, int& num_threads, std::string& table_path, std::string& result_path);
 
